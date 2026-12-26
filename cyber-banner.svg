@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#0a0a0c"/>
+<path d="M0 30H170L200 0M0 270H780L810 240H1200M980 0L930 50H1200" fill="none" stroke="#fcee0a" stroke-width="3"/>
+<path d="M0 290H1200M0 20H1200" stroke="#00f0ff" opacity=".35" stroke-dasharray="8 8"/>
+<g fill="#fcee0a" font-family="monospace"><text x="50" y="75" font-size="18">SYS.2077 // DEVELOPER NETWORK</text><text x="50" y="160" font-size="72" font-weight="bold">Mouhi03_</text><text x="54" y="207" font-size="24">DATA SCIENCE &amp; ARTIFICIAL INTELLIGENCE</text></g>
+<g fill="#00f0ff" font-family="monospace" font-size="16"><text x="54" y="252">BUILD / ANALYZE / INNOVATE</text><text x="970" y="275">SYSTEM ONLINE</text></g>
+<g stroke="#ff003c" fill="none" opacity=".7"><path d="M850 190l80 -80 90 40 110 -110"/><circle cx="930" cy="110" r="5"/><circle cx="1020" cy="150" r="5"/></g>
+</svg>
