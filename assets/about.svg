@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<rect width="1000" height="300" rx="8" fill="#090a0e" stroke="#fcee0a" stroke-width="2"/>
+<path d="M0 52H1000M0 299H1000" stroke="#00e5ff" opacity=".35" stroke-dasharray="5 8"/>
+<path d="M28 28H245L265 8H420" stroke="#fcee0a" stroke-width="3" fill="none"/>
+<g font-family="monospace"><text x="32" y="39" fill="#fcee0a" font-size="22" font-weight="bold">// OPERATOR PROFILE</text>
+<text x="40" y="100" fill="#00e5ff" font-size="17">IDENTITY</text><text x="40" y="130" fill="#eeeeee" font-size="22" font-weight="bold">Mouhieddine / Mouhi03</text>
+<text x="40" y="177" fill="#00e5ff" font-size="17">SPECIALIZATION</text><text x="40" y="205" fill="#eeeeee" font-size="19">Data Science • Artificial Intelligence</text>
+<text x="40" y="250" fill="#fcee0a" font-size="17">CURRENT OBJECTIVE: BUILD INTELLIGENT SYSTEMS</text>
+<text x="700" y="100" fill="#ff003c" font-size="17">CORE INTERESTS</text><text x="700" y="135" fill="#eeeeee" font-size="17">Machine Learning</text><text x="700" y="165" fill="#eeeeee" font-size="17">Generative AI / RAG</text><text x="700" y="195" fill="#eeeeee" font-size="17">MLOps / Big Data</text><text x="700" y="225" fill="#eeeeee" font-size="17">Computer Vision</text></g></svg>
